@@ -22,18 +22,18 @@
 
 ### 方式一：预编译 exe（推荐）
 
-从本仓库 **Releases** 下载：
+直接运行 `bin/` 目录下的预编译程序，无需安装 Python 或任何外部文件：
 
-- `ArkhamUI-ES-GUI.exe` —— 图形界面版：自动检测客户端路径，一键安装／预演校验／还原原始中文，带进度条与实时日志
-- `ArkhamUI-ES-Installer.exe` —— 命令行版
+- `bin\ArkhamUI-ES-GUI.exe` —— 图形界面版：自动检测客户端路径，一键安装／预演校验／还原原始中文，带进度条与实时日志
+- `bin\ArkhamUI-ES-Installer.exe` —— 命令行版
 
-双击运行即可，无需安装 Python 或任何外部文件。命令行版支持：
+命令行版支持：
 
 ```bat
-ArkhamUI-ES-Installer.exe                          :: 直接安装
-ArkhamUI-ES-Installer.exe --dry-run                :: 只校验不写入
-ArkhamUI-ES-Installer.exe --restore                :: 还原原始中文
-ArkhamUI-ES-Installer.exe --client "<客户端目录>"   :: 指定客户端路径
+bin\ArkhamUI-ES-Installer.exe                          :: 直接安装
+bin\ArkhamUI-ES-Installer.exe --dry-run                :: 只校验不写入
+bin\ArkhamUI-ES-Installer.exe --restore                :: 还原原始中文
+bin\ArkhamUI-ES-Installer.exe --client "<客户端目录>"   :: 指定客户端路径
 ```
 
 ### 方式二：源码运行
@@ -61,6 +61,9 @@ pyinstaller --onefile --windowed --name ArkhamUI-ES-GUI ^
 ## 目录结构
 
 ```
+bin/
+  ArkhamUI-ES-GUI.exe     预编译图形界面一键安装器
+  ArkhamUI-ES-Installer.exe 预编译命令行一键安装器
 src/
   all_in_one_es_gui.py     tkinter 图形界面入口
   all_in_one_es.py         统一安装／还原编排（CLI 入口）
@@ -96,4 +99,4 @@ docs/
 
 ## 许可与声明
 
-本项目的补丁脚本与译文资源按 MIT License 提供；`Arkham Horror: The Card Game` 及相关名称、规则与美术归 Fantasy Flight Games / Asmodee 所有。玩家卡西语术语参考 es.arkhamdb.com 社区翻译。本项目与游戏官方无隶属关系。
+本项目的补丁脚本与译文资源按仓库所附 **GNU GPL v3** 许可证提供；`Arkham Horror: The Card Game` 及相关名称、规则与美术归 Fantasy Flight Games / Asmodee 所有。玩家卡西语术语参考 es.arkhamdb.com 社区翻译。本项目与游戏官方无隶属关系。
