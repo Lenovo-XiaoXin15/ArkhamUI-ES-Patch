@@ -1,0 +1,204 @@
+{
+ "tips": [
+  {
+   "term": "Cazador",
+   "source": "La Hermandad de la Ceniza · Llamas expansivas",
+   "body": "<p>Cazador es una habilidad de palabra clave. Al comienzo de la fase de enemigos, cada enemigo con Cazador que esté preparado y no en combate con un investigador se mueve a un lugar conectado siguiendo la ruta más corta hacia el investigador más cercano. Los enemigos que compartan lugar con uno o más investigadores no se mueven.</p><ul><li>Algunos enemigos designan una presa específica. (Véase «Presa».)</li><li>Si varios investigadores a igual distancia pueden considerarse «el más cercano», el enemigo con Cazador se mueve hacia el investigador que mejor cumpla los requisitos de su presa. Si ninguno los cumple, o si el enemigo no tiene la palabra clave Presa, lo decide el investigador principal.</li><li>Si un enemigo con Cazador debiera moverse a un lugar pero una habilidad de carta se lo impide, ese enemigo no se mueve.</li></ul>"
+  },
+  {
+   "term": "Represalia",
+   "source": "La Hermandad de la Ceniza · Llamas expansivas",
+   "body": "<p>Represalia es una habilidad de palabra clave. Cuando un investigador ataca a un enemigo no agotado con Represalia y falla la prueba, tras aplicar todos los resultados de dicha prueba, ese enemigo ataca al investigador. El enemigo no se agota tras realizar este ataque de represalia.</p><ul><li>Este ataque se produce tanto si el enemigo está en combate con el investigador que lo atacó como si no.</li></ul>"
+  },
+  {
+   "term": "Peligro",
+   "source": "La Hermandad de la Ceniza · Llamas expansivas",
+   "body": "<p>Peligro es una habilidad de palabra clave. Al resolver una carta de encuentro con Peligro, el investigador no puede consultar con los demás jugadores. Mientras se resuelve esa carta, los demás jugadores no pueden jugar cartas, activar habilidades ni comprometer cartas en una prueba de habilidad de ese investigador.</p>"
+  },
+  {
+   "term": "Presa",
+   "source": "La Hermandad de la Ceniza · Llamas expansivas",
+   "body": "<p>Presa es una habilidad de palabra clave. Cuando tienen oportunidad, algunos enemigos persiguen a un investigador concreto. El recuadro de texto de esos enemigos indica la palabra clave Presa y, entre paréntesis, con quién deben entablar combate.</p><ul><li>Cuando hay varios investigadores a igual distancia (o varios investigadores en el lugar del enemigo), un enemigo con Presa elige como objetivo al investigador que mejor cumpla los requisitos de su presa.</li></ul>"
+  },
+  {
+   "term": "Condena",
+   "source": "La Hermandad de la Ceniza · Llamas expansivas",
+   "body": "<p>Condena es una habilidad de palabra clave. Cuando un enemigo con Condena es derrotado (tanto por un investigador como por un efecto de escenario), se coloca 1 ficha de condena sobre el complot actual. Este efecto puede hacer avanzar el complot actual.</p><ul><li>Los efectos que «descartan» a un enemigo no cuentan como derrotarlo y no activan la palabra clave Condena.</li></ul>"
+  },
+  {
+   "term": "Oleada",
+   "source": "La Hermandad de la Ceniza · Llamas expansivas",
+   "body": "<p>Oleada es una habilidad de palabra clave. Después de que un investigador robe y resuelva una carta de encuentro con Oleada, debe robar y resolver otra carta de encuentro.</p><ul><li>Si un investigador roba una carta con Oleada durante la configuración, debe resolver igualmente la palabra clave Oleada.</li></ul>"
+  },
+  {
+   "term": "Distante",
+   "source": "La Hermandad de la Ceniza · Humo y espejos",
+   "body": "<p>Distante es una habilidad de palabra clave. Los enemigos con Distante no entablan combate automáticamente con los investigadores de su lugar.</p><ul><li>Los enemigos con Distante aparecen sin estar en combate.</li><li>Los investigadores pueden entablar combate con un enemigo con Distante mediante una acción de combate o una habilidad de carta.</li><li>Mientras un enemigo con Distante no esté en combate con ningún investigador, los investigadores no pueden atacarlo ni evadirlo.</li></ul>"
+  },
+  {
+   "term": "Alerta",
+   "source": "La Hermandad de la Ceniza · Humo y espejos",
+   "body": "<p>Alerta es una habilidad de palabra clave. Cuando un investigador intenta evadir a un enemigo no agotado con Alerta y falla la prueba, tras aplicar todos los resultados de dicha prueba, ese enemigo ataca al investigador. El enemigo no se agota tras realizar este ataque de alerta.</p><ul><li>Este ataque se produce tanto si el enemigo está en combate con el investigador que intentó evadirlo como si no.</li></ul>"
+  },
+  {
+   "term": "Evasivo",
+   "source": "La Hermandad de la Ceniza · Humo y espejos",
+   "body": "<p>Evasivo es una habilidad de palabra clave que representa a un enemigo que evade a los investigadores para salvar la vida o lograr su propio propósito. Cuando un enemigo no agotado con Evasivo ataca o es atacado, al finalizar la resolución de ese ataque desengancha inmediatamente de todos los investigadores, se mueve a un lugar conectado (si es posible, a uno sin investigadores) y luego se agota.</p><ul><li>Este efecto se resuelve tanto si el enemigo está en combate con el investigador que lo atacó como si no.</li></ul>"
+  },
+  {
+   "term": "Patrulla",
+   "source": "Las llaves escarlata",
+   "body": "<p class='basic'>Algunos enemigos tienen la palabra clave Patrulla. Durante la fase de enemigos (paso de marco 3.2), cada enemigo con Patrulla que esté preparado y sin combate se mueve a un lugar conectado siguiendo la ruta más corta hacia el lugar indicado entre paréntesis.</p><ul><li>Si varios lugares cumplen la indicación, el investigador principal decide hacia cuál se mueve el enemigo.</li><li>Si una habilidad de carta bloquea el movimiento de un enemigo con Patrulla, ese enemigo no se mueve.</li></ul>"
+  },
+  {
+   "term": "Enjambre X",
+   "source": "Caza en los sueños",
+   "body": "<p class='basic'>Un enemigo con la palabra clave Enjambre X representa en realidad un grupo de enemigos que actúan al unísono. Al poner en juego a un enemigo con Enjambre X, coloca sin mirar las X cartas superiores de tu mazo boca abajo bajo ese enemigo como cartas de enjambre. El enemigo situado sobre esas cartas se denomina «enemigo cabecera». Algunos efectos de cartas de escenario también indican a los jugadores que añadan cartas de enjambre a un enemigo; resuélvelos del mismo modo.</p><ul><li>Si no está claro qué investigador debe añadir las cartas de enjambre, lo hace el investigador principal.</li><li>A efectos de casi todo, cada carta de enjambre bajo el enemigo cabecera cuenta como un individuo separado de ese enemigo. Cada carta de enjambre tiene los mismos valores y texto que su carta cabecera. (Por ejemplo, si un investigador entabla combate con un enemigo cabecera que tiene 2 cartas de enjambre debajo, está en combate con 3 enemigos en total.)</li><li>Durante el paso de ataques enemigos de la fase de enemigos, cada carta de enjambre ataca por separado. Después de que el enemigo cabecera y todas sus cartas de enjambre hayan atacado en ese paso, agótalos a todos.</li><li>Cada carta de enjambre puede ser atacada o recibir daño por separado, pero el enemigo cabecera no puede ser derrotado mientras aún tenga cartas de enjambre debajo. Cuando una carta de enjambre es derrotada, el daño sobrante puede aplicarse a otra carta de enjambre bajo el mismo enemigo cabecera o al propio enemigo cabecera. (Por ejemplo, Tony Morgan ataca con la pistola corta .41 a un Zoog Acechador con 2 cartas de enjambre debajo. El ataque inflige 2 puntos de daño. El primer punto derrota una carta de enjambre, de modo que el punto sobrante puede aplicarse a la otra carta de enjambre y derrotarla también.)</li><li>Cuando una carta de enjambre abandona el juego, colócala en el fondo del mazo de su propietario. Si no sabes quién es el propietario de una carta de enjambre, puedes mirarla para comprobarlo.</li><li>El enemigo cabecera y todas sus cartas de enjambre se mueven, entablan combate y se agotan como una sola unidad. (Por ejemplo, si se evita al enemigo cabecera o a cualquiera de sus cartas de enjambre, todos se agotan y desenganchan.)</li></ul>"
+  },
+  {
+   "term": "Sellado",
+   "source": "La era olvidada",
+   "body": "<p class='basic'>Cuando una carta con la palabra clave Sellado entra en juego, además de pagar su coste, su controlador debe encontrar la ficha de caos indicada en la bolsa de caos y colocarla sobre esa carta, sellándola. Si se puede elegir qué ficha sellar, lo decide el controlador de la carta. Si la ficha indicada no está en la bolsa de caos, la carta no puede entrar en juego.</p><p class='basic'>Las fichas de caos selladas no se consideran en la bolsa de caos, por lo que no pueden extraerse de ella como parte de una prueba de habilidad o una habilidad. Cuando una ficha de caos es «liberada», vuelve a la bolsa de caos y deja de estar sellada. Si una carta con una o más fichas de caos selladas abandona el juego por cualquier motivo, todas las fichas selladas sobre ella se liberan de inmediato.</p><p class='basic'>Algunas cartas (con o sin la palabra clave Sellado) también pueden tener habilidades que sellan una o más fichas de caos. Resuélvelas del mismo modo: encuentra la ficha indicada en la bolsa de caos, retírala y colócala sobre la carta. Si la ficha indicada no está en la bolsa de caos, el efecto falla.</p>"
+  },
+  {
+   "term": "Despiadado",
+   "source": "La ciudad sumergida",
+   "body": "<p class='basic'>Tras el paso de procedimiento 3.3 de la fase de enemigos, cada enemigo con Despiadado que haya atacado durante esa fase (incluso si su ataque fue cancelado) se prepara y ataca de nuevo al investigador con el que esté en combate.</p>"
+  },
+  {
+   "term": "Oculto",
+   "source": "El camino a Carcosa (denominado «Oculto» en la guía)",
+   "body": "<p class='basic'>Algunas cartas de encuentro de «El camino a Carcosa» tienen la palabra clave Oculto. Las cartas con Oculto tienen una habilidad de revelación que las añade en secreto a tu mano; no se puede mostrar la carta ni su texto a los demás investigadores. Mientras una carta con Oculto esté en tu mano, se considera que está en tu zona de amenaza: sus habilidades continuadas están activas y sus habilidades pueden activarse, pero solo tú puedes hacerlo. Las cartas con Oculto cuentan para tu límite de cartas en mano, pero no pueden descartarse de la mano por ningún medio salvo el indicado en su texto. Al ser descartadas, las cartas con Oculto van al descarte de encuentros; no permanecen en tu mazo como las debilidades. Para disfrutar plenamente de la experiencia, se recomienda a los jugadores mantener el «juego de rol» y no compartir información sobre las cartas con Oculto que tengan en la mano.</p>"
+  },
+  {
+   "term": "Oculto",
+   "source": "Caza en los sueños",
+   "body": "<p class='basic'>Una carta de encuentro o debilidad con la palabra clave Oculto tiene una habilidad de revelación que la añade en secreto a tu mano; no debe mostrarse la carta ni su texto a los demás investigadores.</p><ul><li>Mientras una traición con Oculto esté en tu mano, se considera que está en tu zona de amenaza: sus habilidades continuadas están activas y sus habilidades pueden activarse, pero solo tú puedes hacerlo.</li><li>Mientras un enemigo con Oculto esté en tu mano, no se considera que esté en combate contigo ni en tu zona de amenaza y, salvo indicación en contrario, no ataca; pero sus habilidades continuadas están activas y solo tú puedes activar sus habilidades.</li><li>Las cartas con Oculto cuentan para el límite de cartas en mano y no pueden descartarse de la mano por ningún medio salvo el indicado en la carta. Al descartarse, se colocan en el descarte correspondiente.</li></ul><p class='basic'>Para disfrutar plenamente de la experiencia, se recomienda a los jugadores mantener el «juego de rol» y no compartir información sobre las cartas con Oculto que tengan en la mano.</p>"
+  },
+  {
+   "term": "Encantado",
+   "source": "El círculo roto",
+   "body": "<p class='basic'>Encantado es una nueva habilidad que aparece en algunos lugares. Si un investigador falla una prueba de habilidad al investigar un lugar, tras aplicar todos los resultados de esa prueba debe resolver todas las habilidades «Encantado -» de ese lugar.</p><p class='basic'>Si un lugar tiene al menos una habilidad «Encantado -» (impresa o conseguida por otros medios), se considera «Encantado» a efectos de otras cartas.</p>"
+  },
+  {
+   "term": "Explorar",
+   "source": "La era olvidada",
+   "body": "<p class='basic'>En este escenario, algunas habilidades llevan el icono de acción Explorar. Estas habilidades sirven para buscar nuevos lugares y ponerlos en juego, y se activan mediante la acción «Activar».</p><p class='basic'>Una habilidad de Explorar te indica que robes la carta superior del «mazo de exploración». El mazo de exploración se prepara en algunos escenarios y consta de varias cartas de lugar de una sola cara y traiciones.</p><ul><li>Cada habilidad de Explorar especifica la categoría de lugar que buscas. Al robar un lugar de esa categoría, colócalo en juego y muévete a él; esto cuenta como una exploración «exitosa».</li><li>Al robar otro lugar, déjalo junto al mazo de exploración y sigue robando hasta obtener un lugar de la categoría indicada o una traición. Al terminar la acción, baraja todos los lugares deixados junto al mazo de exploración de vuelta en él.</li><li>Al robar una traición, resuélvela con normalidad; si se descarta, va al descarte de encuentros. El mazo de exploración no tiene descarte; esto cuenta como una exploración «fallida».</li><li>Al colocar en juego un lugar de una sola cara desde el mazo de exploración, coloca sobre él tantas pistas como indique su valor de pistas.</li></ul><p>*Ejemplo: el complot 1a «Exploración de la naturaleza» tiene la habilidad: «{'{'}action{'}'}: Explorar. Roba la carta superior del mazo de exploración. Si es un lugar conectado, colócalo en juego y muévete a él». Ursula Downs está en el Campamento de Exploración y busca un lugar nuevo al que ir. Gasta su primera acción en explorar y roba la carta superior del mazo de exploración. Obtiene el Sendero Sinuoso. Como el Sendero Sinuoso no está conectado al Campamento de Exploración, lo deja junto al mazo y roba la siguiente carta. Esta vez roba la traición «Escasez de suministros», la resuelve con normalidad y la envía al descarte de encuentros. Su exploración ha fallado y debe barajar el Sendero Sinuoso de vuelta al mazo de exploración. Ursula decide explorar de nuevo y gasta su segunda acción. Esta vez roba el Camino de Espinas, que sí está conectado al Campamento de Exploración. Su exploración tiene éxito: coloca el Camino de Espinas en juego con tantas pistas como su valor indique, y Ursula se mueve de inmediato del Campamento al Camino de Espinas.*</p>"
+  },
+  {
+   "term": "Suministros",
+   "source": "La era olvidada",
+   "body": "<p class='basic'>En momentos concretos de «La era olvidada», los investigadores pueden elegir qué suministros llevan consigo a la expedición a la selva. Estos suministros se anotan en la columna «Suministros» de cada investigador en el diario de escenario. Los suministros se compran con puntos de suministro; cada vez que un investigador tiene la oportunidad de comprar suministros, recibe puntos de suministro. Los puntos no utilizados no se anotan y se pierden.</p><p class='basic'>Los suministros que lleva un investigador determinan las opciones disponibles durante la partida y en la historia de este escenario. Los suministros no tienen efectos independientes; algunos efectos de cartas, opciones de la historia y finales cambian o se vuelven disponibles según los suministros que lleve cada investigador.</p>"
+  },
+  {
+   "term": "Venganza X",
+   "source": "La era olvidada",
+   "body": "<p class='basic'>Algunas cartas de encuentro tienen un valor de venganza. «Venganza X» significa que la carta vale X puntos de venganza. Al igual que con Victoria X, cuando los investigadores superan una carta de encuentro con Venganza X, la colocan en la zona de victoria hasta el final del escenario. Sin embargo, la venganza representa la atención y la hostilidad de la Serpiente Padre, y por lo general conviene evitar acumular puntos de venganza.</p><p class='basic'>Salvo que otra carta de encuentro lo mencione explícitamente, los puntos de venganza de la zona de victoria no afectan al juego.</p><ul><li>Al derrotar a un enemigo con Venganza X, coloca esa carta en la zona de victoria en lugar del descarte.</li><li>Al final del escenario, coloca en la zona de victoria cada lugar con Venganza X que esté en juego, boca arriba y sin pistas.</li><li>Cuando una traición con Venganza X termina de resolverse, coloca esa carta en la zona de victoria en lugar del descarte.</li><li>Salvo que una carta tenga a la vez Victoria X y Venganza X, las cartas con puntos de venganza no tienen puntos de victoria.</li></ul>"
+  },
+  {
+   "term": "Compañero",
+   "source": "Los confines de la Tierra",
+   "body": "<p class='basic'>Compañero es una habilidad de palabra clave que aparece en los 9 activos de historia del grupo de encuentros «Equipo de expedición». Estos activos representan aliados poderosos que pueden acompañar a los investigadores y ayudarles a tener éxito en los escenarios de esta campaña, pero llevar un compañero también conlleva el riesgo de perderlo permanentemente.</p><ul><li>Al comienzo de cada escenario, cada investigador puede elegir un activo de compañero y colocarlo en juego. Los activos de compañero no pueden incluirse en el mazo de un investigador; en cada escenario se puede elegir un compañero distinto o ninguno.</li><li>Un activo de compañero no puede abandonar el juego salvo que sea derrotado; si un investigador es derrotado, el activo de compañero que lo acompañaba también es derrotado.</li><li>Cuando un activo de compañero es derrotado, retíralo del juego y tacha el nombre de ese personaje en la sección «Equipo de expedición» del diario de escenario.</li><li>Al final de cada partida, anota en la sección «Equipo de expedición» del diario de escenario el daño y el horror recibidos por los activos de compañero en juego.</li><li>Cuando un investigador se retira, su activo de compañero abandona el juego sin ser derrotado, conservando su daño y horror para anotarlos al terminar la partida.</li></ul>"
+  },
+  {
+   "term": "Vehículo",
+   "source": "La conspiración de Innsmouth · Arrecife del Diablo",
+   "body": "<p class='basic'>Los activos con la palabra clave Vehículo representan medios de transporte que los investigadores pueden abordar o abandonar, y siguen estas reglas:</p><ul><li>Cuando la ficha pequeña de un investigador se superpone con la de un vehículo, ese investigador está dentro del vehículo; cuando se superpone con la del lugar, no está dentro del vehículo, aunque el vehículo esté en el mismo lugar.<ul><li>Como habilidad {'{'}action{'}'}, un investigador puede entrar o salir de un vehículo de su lugar; mueve su ficha pequeña al vehículo o de vuelta al lugar para indicar su posición. Cada investigador puede hacerlo una vez por ronda.</li><li>Un investigador dentro de un vehículo también se considera en el lugar de ese vehículo.</li><li>Mientras esté dentro de un vehículo, el investigador no puede moverse por separado del vehículo.</li></ul></li><li>Los vehículos suelen tener una habilidad para moverse a lugares conectados; cuando un vehículo se mueve, todos los investigadores dentro de él se mueven con él.</li><li>Salvo indicación en contrario, los vehículos no alteran de ningún modo el movimiento ni el combate de los enemigos.</li></ul>"
+  },
+  {
+   "term": "Camino X",
+   "source": "La conspiración de Innsmouth · Horror a toda velocidad",
+   "body": "<p class='basic'>En este escenario, los investigadores recorren la vieja carretera de Innsmouth desde Innsmouth hasta Punta Halcón. La carretera se extiende aproximadamente de izquierda a derecha y de vez en cuando se bifurca.</p><p class='basic'>Cada vez que se revela un lugar con la palabra clave Camino X, si no hay ningún lugar delante de él, coloca X lugares nuevos boca arriba en una nueva columna delante de él. El primero debe ser la carta superior del mazo de Carretera; los demás se eligen de entre los lugares de «Largo camino sinuoso» puestos a un lado (o los máximos posibles si no hay suficientes) y se barajan para que los jugadores no distingan cuál es cuál.</p><ul><li>Por lo general conviene evitar el Largo camino sinuoso, ya que retrasa el avance y reduce el tiempo disponible para llegar a Punta Halcón.</li><li>En este escenario, cada lugar está conectado con todos los lugares de las columnas anterior y siguiente, pero no con los demás lugares de su misma columna.</li></ul>"
+  },
+  {
+   "term": "Espejismo X",
+   "source": "Los confines de la Tierra · Espejismo mortal",
+   "body": "<p class='basic'>La palabra clave Espejismo representa lugares que emergen de los recuerdos de ti y tus compañeros. Estos lugares no tienen cara oculta, por lo que entran en juego boca arriba. La parte trasera del lugar no es una cara no revelada, sino una carta de historia. Estas cartas de historia adentran a los investigadores en extraños espejismos y desbloquean nuevos recuerdos en forma de lugares o cartas de encuentro. El número de la palabra clave Espejismo indica la cantidad de pistas necesarias para voltear el lugar; el nombre de la carta entre paréntesis indica qué recuerdo puede manifestarse.</p><ul><li>Como habilidad {'{'}action{'}'}, los investigadores situados en un lugar con Espejismo pueden gastar en conjunto la cantidad de pistas indicada para voltearlo y resolver la carta de historia de su otra cara.</li><li>Al entrar en juego un lugar con Espejismo (incluso durante la configuración), su valor de pistas se reduce en el valor de Espejismo por cada una de las cartas enumeradas en su palabra clave que ya esté en juego o en la zona de victoria.</li><li>Si todas las cartas enumeradas en la palabra clave Espejismo de un lugar ya están en juego o en la zona de victoria, ese lugar está «libre de espejismo». Un lugar libre de espejismo no puede volverse a voltear.</li></ul>"
+  },
+  {
+   "term": "Oculto",
+   "source": "Caza en los sueños · La búsqueda de Kadath",
+   "body": "<p class='basic'>Muchos lugares de este escenario tienen la palabra clave _Oculto_. Indica que el lugar esconde conocimiento o ayuda que los investigadores deben encontrar antes de poder aprovecharlos.</p><p class='basic'>Como habilidad {'{'}action{'}'}, un investigador situado en un lugar con _Oculto_ que no tenga pistas puede voltearlo y resolver el texto de su otra cara.</p>"
+  },
+  {
+   "term": "Encubierto X",
+   "source": "Las llaves escarlata",
+   "body": "<p class='basic'>Encubierto X es una palabra clave que aparece en algunas cartas de enemigo de «Las llaves escarlata». Un enemigo encubierto representa una amenaza oculta; su ubicación sigue siendo un misterio hasta que los investigadores logran revelar dónde se encuentra y, en ocasiones, incluso su verdadera identidad.</p><p class='basic'>Cuando un escenario incluye uno o más enemigos encubiertos, los investigadores colocan a un lado varias fichas pequeñas de Encubierto. Estas fichas son de doble cara: la cara boca abajo representa un posible emplazamiento del enemigo encubierto, y la cara revelada muestra la verdadera naturaleza de la ficha: la ubicación real del enemigo o un simple señuelo. La ficha del enemigo marca dónde se esconde el enemigo en las sombras; un señuelo indica que allí no hay nada relevante, quizá solo un transeúnte inocente o una ilusión de luz y sombra.</p><p class='basic'>Cuando un investigador roba un enemigo con Encubierto X (o se le indica resolver la palabra clave Encubierto de un enemigo), coloca a ese enemigo en el área de juego sobre el mazo de complot en lugar de en cualquier lugar. Esa área se denomina «las Sombras» y representa que los investigadores saben que esos enemigos se hallan en algún punto del mapa, pero desconocen su ubicación exacta. A continuación, ese investigador toma la ficha pequeña de Encubierto correspondiente al enemigo, junto con X fichas de señuelo (según el valor Encubierto X del enemigo), las baraja boca abajo y las reparte lo más uniformemente posible entre los lugares en juego, empezando por el más cercano a él. Después, en cualquiera de esos lugares que ya tuviera una o más fichas de Encubierto, baraja también boca abajo todas las fichas de Encubierto de ese lugar.</p><p>*Por ejemplo: Amina roba a un Agente de la Camarada (A) con «Encubierto 2». Primero coloca al Agente de la Camarada en las Sombras, luego toma la ficha pequeña del Agente de la Camarada (A) y dos fichas de señuelo, las baraja boca abajo y coloca una en cada uno de los tres lugares más cercanos a ella. Si cualquiera de esos lugares ya tenía una o más fichas de Encubierto, también baraja todas las fichas de Encubierto de ese lugar.*</p><p class='basic'>Los enemigos en las Sombras siguen estas reglas adicionales:</p><ul><li>Los enemigos en las Sombras se consideran en juego, pero no en ningún lugar concreto. No pueden moverse hasta abandonar las Sombras.</li><li>Un enemigo en las Sombras puede considerarse «el más cercano», pero solo si no hay enemigos en ningún lugar del juego.</li><li>Los enemigos en las Sombras no pueden recibir daño ni abandonar el juego debido a efectos de cartas de jugador.</li></ul>"
+  },
+  {
+   "term": "Massivo",
+   "source": "Referencia de reglas (traducción no oficial)",
+   "body": "<p>Massivo es una habilidad de palabra clave.</p><ul><li>Un enemigo con Massivo que esté preparado entabla combate con cada investigador de su lugar; cuando está agotado, no está en combate con nadie.</li><li>Un enemigo con Massivo nunca se coloca en la zona de amenaza de un investigador, ni sigue al investigador en combate cuando este abandona el lugar.</li><li>Durante la fase de enemigos, ataca por turnos a cada investigador en combate con él (el orden lo decide el investigador principal), y solo se agota después de resolver el último ataque.</li><li>Sus ataques de oportunidad solo afectan al investigador que los provocó.</li><li>Si un investigador falla la prueba al atacarlo, no inflige daño a otros investigadores en combate con él.</li></ul>"
+  },
+  {
+   "term": "Rápido",
+   "source": "Referencia de reglas (traducción no oficial)",
+   "body": "<p>Jugar una carta Rápida no cuesta una acción y no se juega mediante la acción «Jugar», por lo que hacerlo no provoca ataques de oportunidad.</p><ul><li>Los eventos Rápidos se juegan cuando lo permita su texto de juego: en el momento indicado o en cualquier ventana de jugador durante el periodo indicado.</li><li>Los activos Rápidos pueden jugarse en cualquier ventana de jugador durante el turno de su controlador.</li></ul>"
+  },
+  {
+   "term": "Permanente",
+   "source": "Referencia de reglas (traducción no oficial)",
+   "body": "<p>Permanente es una palabra clave de construcción de mazos.</p><ul><li>Las cartas Permanentes no cuentan para el tamaño del mazo, pero deben cumplir todas las demás restricciones de construcción.</li><li>Están en juego desde el comienzo de cada partida; no se barajan en el mazo durante la configuración.</li><li>No abandonan el juego salvo que el investigador sea eliminado. Una vez añadidas al mazo, no pueden retirarse ni sustituirse salvo indicación en contrario de la carta.</li></ul>"
+  },
+  {
+   "term": "Revelación",
+   "source": "Referencia de reglas (traducción no oficial)",
+   "body": "<p>Las habilidades de Revelación aparecen en cartas de encuentro y debilidades.</p><ul><li>Cuando un investigador roba una carta de encuentro, primero resuelve su habilidad de Revelación y solo después entra en juego; las traiciones van al descarte tras resolverse, salvo indicación en contrario.</li><li>Cuando una debilidad llega a la mano de un investigador, resuelve de inmediato su habilidad de Revelación como si hubiera sido robada.</li><li>Las habilidades de Revelación robadas durante la configuración se resuelven una vez comenzada la partida.</li></ul>"
+  },
+  {
+   "term": "Generación",
+   "source": "Referencia de reglas (traducción no oficial)",
+   "body": "<p>Las instrucciones de generación indican dónde entra en juego un enemigo, sea cual sea el modo en que lo haga.</p><ul><li>Un enemigo sin instrucciones de generación entra en combate con el investigador que lo robó.</li><li>Si las instrucciones permiten varios lugares, el investigador que lo genera elige uno; si no hay ningún lugar válido, el enemigo se descarta.</li><li>Un enemigo generado en un lugar entabla combate con los investigadores de ese lugar, salvo que tenga Distante.</li></ul>"
+  },
+  {
+   "term": "Excepcional",
+   "source": "Referencia de reglas (traducción no oficial)",
+   "body": "<p>Excepcional es una palabra clave de construcción de mazos.</p><ul><li>Comprar una carta Excepcional cuesta el doble de su nivel en experiencia.</li><li>Un mazo puede contener como máximo 1 copia de una carta Excepcional con un mismo nombre.</li></ul>"
+  },
+  {
+   "term": "Vinculado",
+   "source": "Referencia de reglas (traducción no oficial)",
+   "body": "<p>Una carta Vinculada está asociada a otra carta de jugador, que es la que la introduce en la partida.</p><ul><li>Las cartas Vinculadas no tienen nivel y no pueden añadirse al mazo mediante opciones de construcción.</li><li>Si un mazo contiene una carta que introduce cartas Vinculadas, estas se ponen a un lado al comienzo de cada partida.</li><li>El número de copias puestas a un lado se limita a la cantidad incluida en el producto en que se publicó por primera vez la carta.</li></ul>"
+  },
+  {
+   "term": "Múltiple",
+   "source": "Referencia de reglas (traducción no oficial)",
+   "body": "<ul><li>Un mazo puede contener hasta 3 copias de una carta Múltiple del mismo nombre, en lugar de 2.</li><li>Cuando un investigador compra una carta Múltiple, también puede comprar gratis hasta 2 copias adicionales del mismo nombre y nivel.</li></ul>"
+  },
+  {
+   "term": "Investigación completa",
+   "source": "Referencia de reglas (traducción no oficial)",
+   "body": "<ul><li>Las cartas con Investigación completa no pueden comprarse directamente: el investigador debe completar primero la tarea indicada en su versión de nivel inferior y anotarla en el diario de campaña.</li><li>Después, cualquier investigador de la campaña puede mejorar la versión de nivel inferior a esta carta siguiendo las reglas normales.</li></ul>"
+  },
+  {
+   "term": "Personalizable",
+   "source": "Referencia de reglas (traducción no oficial)",
+   "body": "<ul><li>Las cartas Personalizables comienzan en nivel 0 y se acompañan de una tabla de mejoras. Cada punto de experiencia gastado permite marcar 1 casilla, normalmente solo entre escenarios.</li><li>Cuando se marcan todas las casillas de una mejora, esta entra en vigor y afecta a cada copia de esa carta en el mazo del investigador.</li><li>El nivel de la carta es la mitad del número de casillas marcadas, redondeando hacia arriba (máximo 10 casillas, es decir, nivel 5).</li><li>Si la carta abandona por completo el mazo, sus mejoras se pierden también.</li></ul>"
+  },
+  {
+   "term": "Victoria X",
+   "source": "Referencia de reglas (traducción no oficial)",
+   "body": "<p>Victoria X: esta carta vale X puntos de victoria.</p><ul><li>Cuando se derrota a un enemigo con puntos de victoria o se termina de resolver una traición con puntos de victoria, se coloca en la zona de victoria en lugar del descarte.</li><li>Al final del escenario, cada lugar en juego, boca arriba, con puntos de victoria y sin pistas se coloca en la zona de victoria.</li><li>Al completar el escenario, los puntos de victoria de la zona de victoria se obtienen como experiencia.</li></ul>"
+  },
+  {
+   "term": "Uso",
+   "source": "Referencia de reglas (traducción no oficial)",
+   "body": "<p>Uso (X «tipo»): cuando esta carta entra en juego, coloca sobre ella X marcadores de recursos. A partir de ese momento se consideran usos de ese tipo, no recursos.</p><ul><li>Cuando un coste exige gastar un uso, retira de la carta un marcador del tipo indicado.</li><li>Una carta solo puede tener usos del tipo indicado en su palabra clave.</li><li>Una carta sin usos permanece en juego salvo que su texto exija descartarla.</li></ul>"
+  },
+  {
+   "term": "Forzado",
+   "source": "Referencia de reglas (traducción no oficial)",
+   "body": "<p>Las habilidades Forzadas se resuelven automáticamente cada vez que se cumple su condición de activación; no se puede optar por no resolverlas.</p><ul><li>Las habilidades Forzadas activadas por una misma condición se resuelven antes que las habilidades [reaction] correspondientes a esa condición.</li><li>Si varias habilidades Forzadas se resuelven a la vez, el investigador principal decide el orden.</li></ul>"
+  },
+  {
+   "term": "Sueño X",
+   "source": "El poder de los sueños (el libro de reglas oficial aún no se ha publicado; elaborado a partir de las cartas y avances oficiales)",
+   "body": "<p>Sueño X es una habilidad de palabra clave. Las cartas con Sueño X no pueden jugarse gastando recursos; en su lugar, se colocan boca abajo en tu área de juego con X marcadores de sueño sobre ellas, convirtiéndose en cartas en sueños.</p><ul><li>Esto cuesta 1 acción; las cartas Rápidas no cuestan acciones.</li><li>Al comienzo de tu turno, retira 1 marcador de sueño de cada carta en sueños que controlas.</li><li>Cuando se retira el último marcador de sueño, voltea la carta boca arriba: un activo entra en juego y un evento se resuelve de inmediato.</li><li>Cada investigador puede controlar como máximo 3 cartas en sueños.</li><li>Colocar una carta boca abajo cuenta como jugarla y está sujeto a las restricciones de «no puedes jugar»; volverla boca arriba no cuenta como jugarla de nuevo.</li></ul>"
+  },
+  {
+   "term": "Carta en sueños",
+   "source": "El poder de los sueños (el libro de reglas oficial aún no se ha publicado; elaborado a partir de las cartas y avances oficiales)",
+   "body": "<p>Una carta boca abajo con marcadores de sueño. No tiene texto, rasgos ni espacios, y no cuenta como activo hasta que se voltea boca arriba.</p><ul><li>Al comienzo de tu turno, retira 1 marcador de sueño de cada carta en sueños que controlas; cuando se retira el último, voltea la carta boca arriba.</li><li>Algunas cartas voltean boca abajo un activo que controlas y colocan marcadores de sueño sobre él. Ese activo abandona el juego y se convierte en una carta en sueños, y vuelve a entrar en juego cuando se retiran todos sus marcadores de sueño.</li><li>Cada investigador puede controlar como máximo 3 cartas en sueños.</li></ul>"
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "note": "Contenido de la página de actualizaciones (Ajustes → Actualizaciones). Las versiones nuevas aparecen primero; una o dos frases sencillas por categoría, sin números de error.",
+ "versions": [
+  {
+   "version": "1.0.5",
+   "title": "Reacciones y estadísticas posteriores a la partida",
+   "date": "2026-12-24",
+   "intro": "Este juego es gratuito y no autoriza a nadie a venderlo. Si lo compraste, solicita un reembolso al vendedor y denúncialo.",
+   "sections": [
+    {
+     "title": "Novedades",
+     "items": [
+      "Al terminar un escenario, todo el equipo puede ver «Estadísticas del escenario» sin esperar al investigador principal.",
+      "Cuando te toque usar una habilidad de reacción, se mostrarán las cartas y sus efectos; pulsa «Activar», «Jugar» o «No usar» directamente.",
+      "En los ajustes puedes activar la activación automática de Asistente de laboratorio, Estudiante de arte y Estudiante de medicina; viene desactivada por defecto."
+     ]
+    },
+    {
+     "title": "Reglas",
+     "items": [
+      "Corregidas las habilidades de Daniela Reyes, Rita Young y Lola Hayes, y la resolución de cartas como Granada MK1, Todo o nada, Elocuencia asombrosa y Estudio de la zona.",
+      "Corregidos los efectos de fichas de caos de Profundo emergente, Bestia lunar, Rastro perdido, Escalera misteriosa y Terror a bordo del Constelación.",
+      "Ya no se pueden insertar escenarios secundarios entre el prólogo y el escenario diurno del mismo día en el Valle de la Cicuta; las partidas guardadas que ya los tengan pueden continuar con normalidad.",
+      "Las cartas de habilidad retiradas del juego ya no se cuentan como cartas comprometidas."
+     ]
+    },
+    {
+     "title": "Interfaz",
+     "items": [
+      "En el mapa de «Horror a toda velocidad» se ve quién viaja en cada vehículo.",
+      "Si un jugador es derrotado a mitad de partida, el valor de «Por investigador» sigue calculándose según el número inicial de investigadores.",
+      "Cuando hay demasiados enemigos y cartas de encuentro sobre ti, se distribuyen en varias filas y ya no tapan los lugares de la izquierda del mapa.",
+      "«Trato injusto» ya no selecciona automáticamente «Nadie paga» e indica quién puede jugar la carta."
+     ]
+    },
+    {
+     "title": "Multijugador y mods",
+     "items": [
+      "Tras reiniciar el anfitrión de la red local, los compañeros vuelven automáticamente a la sala y pueden continuar desde la partida guardada.",
+      "La ventana de sala cabe en una sola pantalla en móviles; si no se puede conectar, se muestran sugerencias sobre qué hacer.",
+      "Al abrir una sala de red local en ordenador, es posible que se te pida confirmar de nuevo «Permitir conexiones de red local».",
+      "Si la actualización de un mod falla o se corta la luz, se conserva la versión anterior."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.0.4",
+   "title": "Nuevas opciones y corrección de cartas",
+   "date": "2026-12-23",
+   "intro": "Este juego es gratuito y no autoriza a nadie a venderlo. Si lo compraste, solicita un reembolso al vendedor y denúncialo.",
+   "sections": [
+    {
+     "title": "Novedades",
+     "items": [
+      "La preparación inicial incluye «Más opciones» para configurar las debilidades aleatorias; el menú de mesa añade «Reiniciar capítulo».",
+      "En «Continuar investigación» puedes renombrar partidas guardadas y consultar mazos; las partidas entre capítulos indican a qué escenario corresponde el siguiente.",
+      "El taller de mazos permite copiar directamente un mazo; la ventana de carta muestra horizontalmente otros niveles de la misma carta.",
+      "Durante la preparación multijugador, pulsa un asiento para ver el mazo de ese jugador; suena una campana cuando te toca el turno.",
+      "Añadidas ventanas de ayuda para «Sueño X» y «Carta en sueños»."
+     ]
+    },
+    {
+     "title": "Reglas",
+     "items": [
+      "Corregida la resolución de varias cartas, incluidas repetición de prueba, reducción de coste, Presa, carga y colocación de Secretos, y el orden de «Roba una carta, y luego...».",
+      "Corregidos problemas de escenario con las miniaturas ocultas, el volteo de escenarios y la bolsa de caos en modo independiente.",
+      "Corregida la propiedad de las cartas de habilidad comprometidas por otro jugador y la resolución de un ataque de oportunidad que interrumpe un robo.",
+      "«El granero» del Valle de la Cicuta pasa a ser una habilidad Forzada según la errata oficial."
+     ]
+    },
+    {
+     "title": "Interfaz",
+     "items": [
+      "Las cartas que no se pueden jugar muestran el motivo; los activos dañados muestran en la esquina de la miniatura su salud y cordura restantes.",
+      "La barra espaciadora sirve como «Continuar»; en los ajustes puedes desactivar las probabilidades de éxito y hacer rectas las líneas del mapa.",
+      "Corregidas varias cartas chinas con errores de impresión; el arte alternativo de los investigadores se puede ampliar con clic derecho.",
+      "Los iconos de habilidad añadidos temporalmente aparecen directamente sobre la carta en dorado; los iconos reducidos se tachan en rojo.",
+      "Los espacios gratuitos de Pluma de ala de cuervo no consumidos durante la mejora se conservan para la siguiente.",
+      "Los mazos guardados tras completar un escenario ya no se marcan erróneamente como «no compatibles»; los mazos existentes funcionan tras la actualización.",
+      "Si una partida guardada está dañada, «Continuar investigación» sigue abriéndose; ya no se corta la música al terminar un escenario.",
+      "Corregidos algunos casos en tabletas a pantalla completa en los que el lápiz táctil no respondía; si persiste tras actualizar, vuelve a informarlo."
+     ]
+    },
+    {
+     "title": "Multijugador y mods",
+     "items": [
+      "Cuando el anfitrión pasa a segundo plano, los compañeros ya no se ralentizan; las cartas jugadas por un compañero permanecen dos segundos junto a su avatar.",
+      "Los mods admiten más reglas: pruebas con ventaja y desventaja, concentración, inmunidad a ser derrotado, cambiar el lugar de generación de enemigos, mazos independientes, gasto de XP entre actos y registros entre partidas.",
+      "Algunas cartas de mod impedían terminar el turno; ya no se bloquea."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.0.3",
+   "title": "Cartas, mejoras y actualización de mods",
+   "date": "2026-12-23",
+   "intro": "Este juego es gratuito y no autoriza a nadie a venderlo. Si lo compraste, solicita un reembolso al vendedor y denúncialo.",
+   "sections": [
+    {
+     "title": "Novedades",
+     "items": [
+      "La mano se puede desplegar en horizontal, reordenar arrastrando y, una vez desbloqueada, ajustar en anchura; los activos se separan automáticamente en filas según su ranura.",
+      "El taller y las mejoras entre partidas en solitario permiten guardar una copia del mazo y ajustar cartas de historia y especiales sin afectar al original.",
+      "Junto a «Buscar la gema» de la Gala de Medianoche puedes consultar directamente los objetivos de puntuación del final de la partida.",
+      "Los mods pueden hacer más: condiciones personalizadas de construcción, mazos adicionales, pruebas de encuentro en lugar de un compañero, etc.; una misma carta admite ambos estilos y los errores indican la carta y el paso exactos."
+     ]
+    },
+    {
+     "title": "Reglas",
+     "items": [
+      "Corregidos la deducción errónea de acciones extra de Bob y Tony, y la resolución de Ojo del Soñador, Negar la existencia, Arco encantado, Red espectral, Fusión de sombras y otras cartas.",
+      "Las fichas reveladas por el Bastón de Kharonath ahora pueden activar Susurros de terror.",
+      "Corregidos múltiples disparos en escenarios multijugador, recompensas de historias secundarias, cicatrices de final y cobro duplicado de mejoras.",
+      "Durante una campaña ya no se pueden comprar cartas marcadas «solo al construir el mazo» en las mejoras intermedias; las ya presentes en partidas antiguas se conservan."
+     ]
+    },
+    {
+     "title": "Interfaz",
+     "items": [
+      "Corregidas varias cartas chinas mal impresidas o sin imagen; las acciones y palabras clave usan ahora la terminología oficial china.",
+      "Se muestran las pistas de los lugares no revelados; el saldo de Legado familiar es más claro y ya no aparecen valores erróneos en las probabilidades de éxito.",
+      "En Android ya no parpadea el retorno desde los ajustes al menú principal."
+     ]
+    },
+    {
+     "title": "Multijugador y partidas guardadas",
+     "items": [
+      "Cuando el anfitrión deshace el escenario anterior, los demás jugadores salen también de la pantalla de mejora; el cuadro de selección de cartas de Revisión por pares ya no tapa los botones.",
+      "Los fallos de búsqueda de red local se notifican de inmediato. Las partidas ilegibles se conservan tal cual y se te indica cómo proceder."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.0.2",
+   "title": "Corrección de la versión 1.0.2",
+   "date": "2026-12-21",
+   "intro": "Este juego es gratuito y no autoriza a nadie a venderlo. Si lo compraste, solicita un reembolso al vendedor y denúncialo.",
+   "sections": [
+    {
+     "title": "Novedades",
+     "items": [
+      "La esquina inferior derecha de la portada incluye ahora el botón «Anuncios», con el número del grupo de jugadores (copiable con un clic) y la página del autor en Bilibili.",
+      "Ampliadas las habilidades de cartas de mod y las condiciones de construcción de mazos de investigadores. La ficha de carta permite consultar las correcciones vigentes."
+     ]
+    },
+    {
+     "title": "Correcciones",
+     "items": [
+      "Corregidos problemas de resolución de cartas, flujo de campaña, recuento de puntos de victoria y mejoras multijugador."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.0.1",
+   "title": "Corrección de la versión 1.0.1",
+   "date": "2026-12-20",
+   "intro": "Primera actualización tras el lanzamiento oficial: correcciones informadas por la comunidad, nueva tribuna de espectadores y mods capaces de crear investigadores.",
+   "sections": [
+    {
+     "title": "Novedades",
+     "items": [
+      "Tribuna de espectadores: en multijugador pulsa «Observar» para entrar, con aprobación del anfitrión.",
+      "Los espectadores ven la misma pantalla que los jugadores, incluidos los cambios de cartas y el orden en tiempo real; el anfitrión puede desactivar la vista de la mano.",
+      "Los espectadores pueden enviar mensajes y señalar elementos con marcadores de distintos colores.",
+      "Los mods ya pueden crear sus propios investigadores.",
+      "La preparación inicial permite elegir «Regreso a La masa que se lo comió todo»; los ajustes añaden la regla casera «Cambiar 1 carta al comenzar».",
+      "Junto al mazo aparecen «Ver mazo» y «Ordenar mano»; pulsar el mazo roba directamente.",
+      "La narración permite ajustar la velocidad, elegir un pasaje para leer desde ahí y resalta el fragmento en lectura."
+     ]
+    },
+    {
+     "title": "Interfaz",
+     "items": [
+      "Cada avance del complot reproduce una animación de volteo; los efectos Forzados «cuando esté a punto de avanzar» se activan manualmente.",
+      "Cuando un marcador especial surte efecto, aparece el texto del efecto y se registra una línea en la barra lateral.",
+      "El memorándum de escenario (por ejemplo, con quién has hablado) ya es visible en el registro durante la partida.",
+      "La ventana de curación continua no se cierra, por lo que puedes seguir pulsando.",
+      "Las selecciones de cartas como «Me debes una» o «Devolver al mazo» se muestran ahora en una ventana centrada.",
+      "La ventana de reglas incluye las reglas adicionales de cada campaña; los adjuntos de enemigos, las llaves y las bifurcaciones del mapa se muestran con mayor claridad.",
+      "Añadidas más opciones sin traducir y unificados los nombres de marcadores con la terminología oficial.",
+      "Las cartas con errores de impresión en sus imágenes chinas indican en la descripción que se resuelven según la versión inglesa original."
+     ]
+    },
+    {
+     "title": "Reglas",
+     "items": [
+      "Corregido el lugar erróneo de las fichas de caos en «Regreso a Ecos del pasado», desenlace 4, y la posibilidad de derrotar antes de tiempo a Hastur en «Regreso a Carcosa tenue».",
+      "Corregidos el recuento total de Bendiciones y Maldiciones, el uso de ranuras por Infección fúngica, la activación repetida del Caballero de la Espada y el gasto excesivo de Calavera adornada.",
+      "Corregida la pérdida de una debilidad robada por «El favor de Molly» al reiniciar un escenario independiente.",
+      "Corregidos los efectos de Rata Joey, Contrainteligencia, Daga de doble filo, Ático de la iglesia, Biblioteca del Valle de la Cicuta y otras cartas.",
+      "Corregidos múltiples casos de resolución y visualización en escenarios autoproducidos como El circo de los muertos y Ages Unwound.",
+      "La palabra clave Espejismo de «Espejismo mortal» pasa a ser una habilidad de acción según el libro de reglas; la XP obtenida por Visión solo puede gastarse en cartas de Presagio."
+     ]
+    },
+    {
+     "title": "Multijugador",
+     "items": [
+      "Mientras un compañero decide si responde, quien robó la carta ya puede ver qué obtuvo.",
+      "Las salas de red local disponen de un puerto alternativo, lo que permite abrir sala incluso con máquinas virtuales o WSL instaladas.",
+      "El color de los marcadores y trazos sigue la clase del investigador, para identificar de un vistazo quién señala; también se pueden marcar la mano y los retratos.",
+      "En red local se puede empezar con un solo jugador y los espectadores pueden unirse después.",
+      "Las partidas en solitario muestran también los detalles del equipo en la esquina superior derecha."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.0.0",
+   "title": "Versión 1.0.0",
+   "date": "2026-12-18",
+   "intro": "Esta es la primera versión oficial. A partir de aquí, los números de versión siguen la secuencia 1.0.0, 1.0.1, etc.; las antiguas versiones fechadas no recibirán más actualizaciones. En esta ocasión todas las plataformas reciben un paquete de instalación completo; antes de instalar, se recomienda subir una copia de seguridad a la nube desde los ajustes.",
+   "sections": [
+    {
+     "title": "Novedades",
+     "items": [
+      "Nuevo escenario: El extraño caso del Dr. Jekyll y Mr. Hyde.",
+      "«El poder de los sueños» viene incluido con el juego: puedes usar entrar en sueños, despertar y la zona de sueños sin importar nada más.",
+      "Completado «Terror a bordo del Constelación».",
+      "«Empezar por capítulo» añade: Los devoradores de sueños, Los confines de la Tierra, Las llaves escarlata, La fiesta del Valle de la Cicuta, Regreso a La noche de la fanática, Regreso a El camino a Carcosa y Regreso a La era olvidada.",
+      "Los mods se pueden importar desde los ajustes en Windows, Android, Mac e iOS."
+     ]
+    },
+    {
+     "title": "Construcción de mazos",
+     "items": [
+      "Límite de expansión: al hacer doble clic en un ciclo durante la creación del mazo, este solo podrá usar cartas desde la Caja básica hasta ese ciclo, y las mejoras posteriores de la campaña se limitarán a ese rango; doble clic de nuevo para cancelar.",
+      "Las mejoras entre partidas en multijugador se realizan simultáneamente: cada jugador hace sus cambios y pulsa «Listo»; cuando todos están listos, el anfitrión continúa. Puedes desmarcar «Listo» para seguir editando.",
+      "Durante la preparación inicial, el anfitrión puede fijar «Límite de expansión para esta partida», sincronizado para todos los jugadores.",
+      "La lista de tabú actualizada a la 2.6.",
+      "El texto de las cartas se unifica con la terminología oficial china y se incorporan imágenes más nítidas.",
+      "Arena: las cartas más usadas aparecen con más frecuencia."
+     ]
+    },
+    {
+     "title": "Interfaz",
+     "items": [
+      "Los ajustes incluyen una nueva pestaña «Partidas guardadas» para sincronización entre dispositivos, sincronización de cuenta y borrado de partidas.",
+      "Reorganizados los botones de Continuar investigación, Preparar investigación y editor de mazos; las opciones menos usadas se agrupan en «...» o «Más opciones».",
+      "Tras avanzar un complot o escenario, la página de la nueva carta muestra directamente sus reglas.",
+      "Los ajustes permiten desactivar las animaciones de vídeo de las cartas.",
+      "La página «Actualizaciones» muestra las novedades de esta versión.",
+      "Terminología unificada con la versión oficial, como «Bolsa de caos», «Ficha de caos» y «Rápido»."
+     ]
+    },
+    {
+     "title": "Correcciones",
+     "items": [
+      "Corregido un conjunto de problemas de reglas según el FAQ oficial.",
+      "Al salir directamente de la mesa de juego también se sube la partida guardada a la nube.",
+      "Corregidos diversos problemas de visualización e interacción informados por los jugadores."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "label": {
+  "theManInThePallidMask": {
+   "investigate": "No descubras pistas; derrota en su lugar al Hombre de la Máscara Pálida"
+  },
+  "chooseDilemmaToResolve": "Elige una carta de dilema para resolver",
+  "addCardToDeck": "Añadir {name} al mazo",
+  "doNotAddCardToDeck": "No añadir {name} al mazo",
+  "thisEnemyAttacksYou": "Este enemigo te ataca",
+  "changeSlot": "Cambiar el espacio de {name} a la ranura @:{slot}",
+  "changeEmptySlot": "Cambiar la ranura @:{fromSlot} vacía a @:{slot}",
+  "dealDirectDamage": "Inflige {count} puntos de daño directo",
+  "dealHorror": "Inflige {count} puntos de horror",
+  "dealDirectDamageAndHorror": "Inflige {damage} puntos de daño directo y {horror} puntos de horror directo",
+  "dontShuffle": "No",
+  "discoverClueAt": "Descubre 1 pista en {name}",
+  "doNotPlaceDoom": "No coloques fichas de condena",
+  "shuffleJewelOfSarnath": "Puedes barajar la Joya de Sarnath en el mazo de encuentros.",
+  "shuffleIn": "Barajar la Joya de Sarnath en el mazo de encuentros",
+  "gainClues": "Obtén 1 pista de la reserva | Obtén {count} pistas de la reserva",
+  "resources": "Recursos",
+  "horror": "Horror",
+  "putOnTopOfEncounterDeck": "Colocar en lo alto del mazo de encuentros",
+  "putOnBottomOfEncounterDeck": "Colocar en el fondo del mazo de encuentros",
+  "moveDoom": "Mover 1 ficha de condena | Mover {count} fichas de condena",
+  "nearestInsectEnemyAttacks": "El enemigo insecto más cercano se agota, se mueve a tu lugar, entabla combate contigo y te ataca de inmediato",
+  "eachInvestigatorDiscardsCardsFromHand": "Cada investigador descarta 1 carta de su mano | Cada investigador descarta {count} cartas de su mano",
+  "eachInvestigatorLosesActions": "Cada investigador pierde 1 acción | Cada investigador pierde {count} acciones",
+  "spendCluesToSucceed": "Gasta pistas para tener éxito automáticamente",
+  "addBloodToken": "Añadir 1 ficha {'{'}blood{'}'} a la bolsa de caos",
+  "drawEncounterCard": "Robar 1 carta de la cima del mazo de encuentros",
+  "searchEncounterDeckAndDiscard": "Buscar en el mazo de encuentros y en el descarte",
+  "leaveOnTop": "Dejar en la cima",
+  "eachInvestigatorTakesDamageOrHorror": "Cada investigador recibe 1 punto de daño o 1 punto de horror",
+  "chooseSkillIcon": "Elige {'{'}{skillIcon}{'}'}",
+  "chooseMinusWild": "Elige menos {'{'}wild{'}'}",
+  "addBlessTokens": "Añadir 1 ficha {'{'}bless{'}'} | Añadir {count} fichas {'{'}bless{'}'}",
+  "removeCurseTokens": "Retirar 1 ficha {'{'}curse{'}'} | Retirar {count} fichas {'{'}curse{'}'}",
+  "moveKey": "Mover {key}",
+  "number": "{count}",
+  "chooseNewDriver": "Elige un nuevo conductor para {name}",
+  "setNamelessMadnessAside": "Poner {count} cartas de Locura sin nombre a un lado",
+  "chooseInvestigatorToTakeSeal": "Elige a un investigador que reciba el sello {'{'}{seal}{'}'}",
+  "lookAtAncientFacility": "Mira la cara boca arriba de hasta dos lugares de Instalación Antigua",
+  "addCurseTokensUpTo": "Añade hasta {count} fichas {'{'}curse{'}'} a la bolsa de caos",
+  "sealCurseTokensUpTo": "Sella hasta {count} fichas {'{'}curse{'}'}",
+  "resourcesToRemove": "Recursos a retirar",
+  "chooseNumberOfCardsToDiscard": "Elige cuántas cartas descartar",
+  "evidence": "Evidencia",
+  "addCurseTokensToChaosBag": "Añade fichas {'{'}curse{'}'} a la bolsa de caos",
+  "doneMovingScientists": "Terminar de mover a los científicos",
+  "doneEngagingEnemies": "Terminar de entablar combate con los enemigos",
+  "doneDiscoveringClues": "Terminar de descubrir pistas",
+  "afterSkillTestOption": "{name}",
+  "cost": {
+   "addCurseTokens": "Añadir {count} fichas {'{'}curse{'}'} a la bolsa de caos",
+   "addCurseTokensEqualToShroud": "Añadir a la bolsa de caos tantas fichas {'{'}curse{'}'} como el valor de ocultación de este lugar",
+   "addCurseTokensEqualToTestDifficulty": "Añadir a la bolsa de caos tantas fichas {'{'}curse{'}'} como la dificultad de esta prueba",
+   "addFrostTokens": "Añadir {count} fichas {'{'}frost{'}'} a la bolsa de caos",
+   "addToken": "Añadir {count} fichas {token} a la bolsa de caos",
+   "atLeastOne": "Al menos una: {inner}",
+   "calculated": "Coste calculado",
+   "calculatedHandDiscard": "Descartar de tu mano",
+   "calculatedResource": "Gastar recursos",
+   "chooseCard": "Elige una carta",
+   "revealChosenCard": "Revela una carta",
+   "chooseTrait": "Elige un rasgo",
+   "chooseEnemy": "Elige un enemigo",
+   "clue": "Gasta 1 pista | Gasta {count} pistas",
+   "costToEnterUnrevealed": "{inner} (al entrar en estado no revelado)",
+   "directDamageAndHorror": "Recibe {damage} puntos de daño directo y {horror} puntos de horror directo",
+   "discard": "Descartar el objetivo",
+   "discardCombined": "Descartar cartas con un coste total de {count}",
+   "discardFrom": "Descartar {count} cartas",
+   "discardHandCount": "Descartar {count} cartas de tu mano",
+   "discardHandAny": "Descartar cualquier cantidad de cartas de tu mano",
+   "discardTopOfDeck": "Descartar las {count} cartas superiores de tu mazo",
+   "discardUnderneath": "Descartar una carta (de debajo)",
+   "discardEncounterUntilFirst": "Descarta cartas de la cima del mazo de encuentros hasta descartar una que cumpla la condición",
+   "discoveredClues": "Gasta pistas descubiertas",
+   "drawEncounterCards": "Robar {count} cartas de encuentro",
+   "dynamicUses": "Gastar {useType}",
+   "enemyAttack": "Recibir un ataque de oportunidad",
+   "assetDoom": "Coloca {count} fichas de condena sobre una carta que controlas",
+   "enemyDoom": "Coloca {count} fichas de condena sobre un enemigo",
+   "eventUses": "Gastar {count} usos de {useType}",
+   "exhaustXAsset": "Agotar X activos",
+   "fieldResource": "Gastar recursos",
+   "flipScarletKey": "Voltear una llave escarlata",
+   "groupClue": "Gastar en conjunto {count} pistas",
+   "groupCluePerPlayer": "Gastar en conjunto {count} pistas {'{'}perPlayer{'}'}",
+   "groupClueX": "Gastar en conjunto X pistas",
+   "groupClueRange": "Gastar en conjunto de {min} a {max} pistas",
+   "groupDiscard": "Descartar en conjunto {count} cartas",
+   "groupResource": "Gastar en conjunto {count} recursos",
+   "groupPlaceClueOnLocation": "Colocar en conjunto {count} pistas en su lugar | Colocar en conjunto {count} pistas en su lugar",
+   "groupPlaceClueOnLocationPerPlayer": "Colocar en conjunto {count} pistas {'{'}perPlayer{'}'} en su lugar",
+   "groupResourcePerPlayer": "Gastar en conjunto {count} recursos {'{'}perPlayer{'}'}",
+   "groupSpendKey": "Gastar en conjunto una llave",
+   "increaseCostOfThis": "Aumenta el coste de esta carta en {count}",
+   "placeClueOnLocation": "Colocar {count} pistas en este lugar | Colocar {count} pistas en este lugar",
+   "cluePerPlayer": "Gastar {count} pistas {'{'}perPlayer{'}'} | Gastar {count} pistas {'{'}perPlayer{'}'}",
+   "placeClueOnLocationPerPlayer": "Colocar {count} pistas {'{'}perPlayer{'}'} en este lugar | Colocar {count} pistas {'{'}perPlayer{'}'} en este lugar",
+   "placeKey": "Colocar una llave",
+   "removeEnemyDamage": "Retirar 1 punto de daño de un enemigo",
+   "resolveHaunted": "Resolver cada habilidad de Encantado",
+   "resourceFromCard": "Gastar {count} recursos de {name} | Gastar {count} recursos de {name}",
+   "resourceFromPool": "Gastar {count} recursos de tu reserva | Gastar {count} recursos de tu reserva",
+   "returnChaosTokenToPool": "Devolver una ficha de caos a la reserva",
+   "returnChaosTokensToPool": "Devolver {count} fichas de caos a la reserva",
+   "releaseChaosToken": "Liberar una ficha de caos",
+   "releaseChaosTokens": "Liberar {count} fichas de caos",
+   "sameLocationGroupClue": "Gastar en conjunto {count} pistas de tu lugar",
+   "sameLocationGroupCluePerPlayer": "Gastar en conjunto {count} pistas {'{'}perPlayer{'}'} de tu lugar",
+   "sameSkillIcon": "Comprometer {count} cartas con el mismo icono de habilidad",
+   "seal": "Sellar una ficha",
+   "sealMulti": "Sellar {count} fichas",
+   "shuffleAttachedIntoDeck": "Barajar la carta adjunta en tu mazo",
+   "shuffleBonded": "Barajar {count} cartas Vinculadas en tu mazo",
+   "shuffleDiscard": "Barajar {count} cartas de tu descarte en tu mazo",
+   "shuffleIntoDeck": "Barajar en el mazo",
+   "shuffleTopOfScenarioDeck": "Barajar las {count} cartas superiores del mazo de escenario en tu mazo",
+   "skillIcon": "Comprometer {count} cartas con el mismo icono de habilidad",
+   "spendKey": "Gastar una llave",
+   "spendTokenKey": "Gastar {count} fichas (como llaves)",
+   "supply": "Gastar un suministro",
+   "upTo": "Hasta {inner}",
+   "use": "Gastar {count} usos de {useType}",
+   "useAll": "Gastar todos los usos de {useType}",
+   "useUpTo": "Gastar de {min} a {max} usos de {useType}"
+  },
+  "ultimatumsAndBoons": {
+   "returnWeakness": "Elige una debilidad para devolver a tu colección"
+  },
+  "cards": {
+   "abyssalTome2": {
+    "doNotPlaceDoom": "No colocar fichas de condena sobre el Tomo Abisal",
+    "placeDoom": "Colocar 1 ficha de condena sobre el Tomo Abisal"
+   },
+   "aethericCurrentYuggoth": {
+    "doNotExhaustEnemy": "No agotar al enemigo",
+    "exhaustEnemyAndMove": "Agotar al enemigo y moverlo"
+   },
+   "ajax": {
+    "moveToField": "Mover a cualquier lugar de Campo",
+    "moveTwice": "Moverse dos veces"
+   },
+   "alienWhispers": {
+    "damageAsset": "Un activo que controlas recibe 1 punto de daño",
+    "horrorAsset": "Un activo que controlas recibe 1 punto de horror"
+   },
+   "baitAndSwitch": {
+    "evadeAndMove": "Evadir. Si tiene éxito y el enemigo no es de Élite, evita a ese enemigo y muévelo a un lugar conectado.",
+    "evadeAndSwitch": "Evadir. Solo puede usarse contra un enemigo no de Élite en un lugar conectado. Si tiene éxito, evita a ese enemigo e intercambia lugares con él."
+   },
+   "brokenBottle": {
+    "discardForDamage": "Descartar para infligir +1 de daño"
+   },
+   "butterflySwords5": {
+    "doNotExhaust": "No agotar",
+    "exhaustForDamage": "Agotar Espadas Mariposa para infligir +1 de daño"
+   },
+   "callForBackup2": {
+    "guardianOption": "Carta {'{'}guardian{'}'}: inflige 1 punto de daño a un enemigo en tu lugar",
+    "mysticOption": "Carta {'{'}mystic{'}'}: cura 1 punto de horror de cualquier carta",
+    "rogueOption": "Carta {'{'}rogue{'}'}: puedes moverte a un lugar conectado",
+    "seekerOption": "Carta {'{'}seeker{'}'}: descubre 1 pista en tu lugar",
+    "survivorOption": "Carta {'{'}survivor{'}'}: cura 1 punto de daño de cualquier carta"
+   },
+   "callOfMadness": {
+    "shuffleTekelili": "Baraja las 3 cartas superiores del mazo de ¡Tk'li-li! en tu mazo"
+   },
+   "corrosiveSlime": {
+    "devourRandomCardFromHand": "El Espécimen 8L-08 devora una carta aleatoria de tu mano",
+    "devourResource": "El Espécimen 8L-08 devora 1 de tus recursos"
+   },
+   "denyExistence": {
+    "cancelDiscardFromHand": "Cancelar el descarte de tu mano",
+    "cancelLoseActions": "Cancelar la pérdida de 1 acción | Cancelar la pérdida de {count} acciones",
+    "cancelLoseResources": "Cancelar la pérdida de 1 recurso | Cancelar la pérdida de {count} recursos"
+   },
+   "denyExistence5": {
+    "drawInstead": "Roba la misma cantidad de cartas en lugar de descartarlas",
+    "gainActionsInstead": "Obtén 1 acción en su lugar | Obtén {count} acciones en su lugar",
+    "gainResourcesInstead": "Obtén 1 recurso en su lugar | Obtén {count} recursos en su lugar",
+    "healDamageInstead": "Cura 1 punto de daño en su lugar | Cura {count} puntos de daño en su lugar",
+    "healHorrorInstead": "Cura 1 punto de horror en su lugar | Cura {count} puntos de horror en su lugar"
+   },
+   "devilFriendOrFoe2": {
+    "damageConcealed": "Infligir daño a las cartas ocultas",
+    "doNotDamageConcealed": "No infligir daño a las cartas ocultas"
+   },
+   "doppelganger1": {
+    "evadeEnemy": "Evadir al enemigo",
+    "moveToLocationOfDoppelganger": "Mover al lugar donde está el Doppelgänger"
+   },
+   "doubleDown2": {
+    "spendResources": "Gastar recursos en Doble Apuesta"
+   },
+   "empiricalHypothesis": {
+    "dealtDamageOrHorror": "Recibes daño u horror",
+    "discardTreacheryOrEnemy": "Descartas una traición o un enemigo del juego",
+    "enterLocationWithShroud3": "Entras en un lugar con ocultación de al menos 3",
+    "failBy2": "Fallaste una prueba por al menos 2 puntos",
+    "runOutOfCards": "Te quedaste sin cartas en la mano",
+    "succeedBy3": "Superaste una prueba por al menos 3 puntos"
+   },
+   "enervation": {
+    "discardHighestCost": "Elige la carta de coste impreso más alto de tu mano y descártala"
+   },
+   "georgeBarnaby": {
+    "donePlacingCards": "Terminar de colocar cartas bajo George Barnaby"
+   },
+   "handCrankFlashlight": {
+    "discardForShroud": "Descartar para reducir en 1 la ocultación de tu lugar hasta el final de la ronda"
+   },
+   "icebreakerLanding": {
+    "recordSmallRadio": "Anota «Radio pequeña» en la sección «Suministros recuperados» del diario de campaña",
+    "removeFrost": "Retirar 1 ficha {'{'}frost{'}'} de la bolsa de caos"
+   },
+   "localMap": {
+    "exhaustAndMove": "Agotar Mapa local y moverte a un lugar investigado"
+   },
+   "ltWilsonStewart": {
+    "drawCard": "Robar 1 carta",
+    "gainResource": "Obtener 1 recurso",
+    "healDamage": "Curar 1 punto de daño al teniente Wilson Stewart",
+    "healHorror": "Curar 1 punto de horror al teniente Wilson Stewart",
+    "plus1SkillValue": "Tu próxima prueba de habilidad obtiene +1 al valor de habilidad"
+   },
+   "manifestationsOfEvil": {
+    "addFrost": "Añadir 1 ficha {'{'}frost{'}'} a la bolsa de caos",
+    "shuffleTekelili": "En orden de turno, cada investigador baraja las 2 cartas superiores del mazo de ¡Tk'li-li! en su propio mazo"
+   },
+   "miasmaticTorment": {
+    "damage": "El activo adjunto recibe 1 punto de daño",
+    "horror": "El activo adjunto recibe 1 punto de horror"
+   },
+   "mysteriesRemain": {
+    "placeClueFromBank": "Coloca 1 pista en tu lugar (tómala de la reserva.)"
+   },
+   "onTheTrail1": {
+    "discoverClueBetween": "Descubre 1 pista en cualquier lugar vacío entre tú y el enemigo elegido",
+    "moveTwiceTowardsEnemy": "Muévete dos veces en dirección a ese enemigo"
+   },
+   "parlorHemlockHouse": {
+    "testForAdditionalDamage": "Supera una prueba de {'{'}intellect{'}'} (4) para infligir 1 punto de daño adicional"
+   },
+   "protectingTheAnirniq2": {
+    "ownerDraws3": "Su propietario roba 3 cartas",
+    "returnAssetToOwner": "Devuelve el activo _Aliado_ a la mano de su propietario"
+   },
+   "ravenousMyconidNurturingStrain4": {
+    "healFromMyconid": "Cura igual cantidad de daño y/o horror al Micónido Voraz",
+    "moveDamageToMyconid": "Traslada igual cantidad de daño y/o horror de los investigadores o activos _Aliado_ de tu lugar al Micónido Voraz"
+   },
+   "searchForTheTruthAdvanced": {
+    "doNothingFinish": "No hacer nada (finaliza esta carta)",
+    "placeClueAndReturnCard": "Coloca esa pista en tu lugar y devuelve a tu mano cualquier carta de tu descarte"
+   },
+   "sledgehammer3": {
+    "exhaustForDamage": "Agotar Maza de Mango Largo"
+   },
+   "songOfTheMagahBird": {
+    "driveAwayTheBirds": "Ahuyentar a las aves",
+    "resistTheCall": "Resistir la llamada"
+   },
+   "stickToThePlan3": {
+    "chooseCards": "Retira de tu mazo hasta 3 eventos _Táctica_ o _Suministro_ y ponlos a un lado."
+   },
+   "stringOfCurses": {
+    "defeatForResources": "Si ese enemigo tiene 1 o más fichas de condena, derótalo. Obtén 1 recurso por cada ficha de condena que tuviera originalmente.",
+    "evadeAndPlaceDoom": "Evada automáticamente a ese enemigo y coloque 1 ficha de condena sobre él. No puede recibir daño durante el resto de la ronda. Descubra 1 pista en su lugar."
+   },
+   "taskForce": {
+    "discoverClueAtTheirLocation": "……descubre 1 pista en su lugar",
+    "moveToConnecting": "……muévete a un lugar conectado.",
+    "resolveAbilityNoCost": "……resuelve una habilidad {'{'}action{'}'} de un activo que controlen sin pagar su coste {'{'}action{'}'}."
+   },
+   "throughTheCracks": {
+    "disengage": "Desengancha de cada enemigo que tengas encima.",
+    "disengageAndMove": "Desengancha de cada enemigo que tengas encima y muévete a un lugar conectado boca arriba.",
+    "move": "Muévete a un lugar conectado boca arriba."
+   },
+   "throughTheCracks2": {
+    "disengage": "Desengancha de cada enemigo que tengas encima.",
+    "disengageAndMove": "Desengancha de cada enemigo que tengas encima y muévete a un lugar conectado boca arriba.",
+    "move": "Muévete a un lugar conectado boca arriba."
+   },
+   "throwTheBookAtThem": {
+    "automaticallyEvade": "Evadir automáticamente al enemigo atacado",
+    "resolveAbilityOnTome": "Tras el ataque, puedes resolver una habilidad {'{'}action{'}'} o {'{'}fast{'}'} del activo elegido (ignorando cualquier coste {'{'}action{'}'})"
+   },
+   "trustyBullwhipAdvanced": {
+    "dealDamageAndEvade": "Este ataque inflige +1 de daño y evita automáticamente al enemigo"
+   },
+   "underworldMarket2": {
+    "chooseMarketDeck": "Retira 10 cartas _Ilegales_ de tu mazo para formar tu mazo de Mercado Clandestino."
+   },
+   "untimelyTransaction1": {
+    "noOnePays": "Nadie paga",
+    "playCard": "Jugar una carta"
+   }
+  },
+  "readyEnemy": "Preparar al enemigo agotado más cercano"
+ },
+ "gameLog": {
+  "discardDownTo": "Debe descartar hasta quedarse con {count} cartas",
+  "discoveredClues": "descubrió {count} pistas",
+  "played": "jugó",
+  "draws": "robó",
+  "chaosToken": "ficha de caos",
+  "chaosTokens": "fichas de caos",
+  "remember": "recordó «{value}»",
+  "forgot": "olvidó «{value}»",
+  "record": "anotó «{value}»"
+ },
+ "log": {
+  "attachesTo": "{card} se adjunta a {target}",
+  "attackCancelled": "Se canceló el ataque de {enemy}",
+  "attackCancelledBy": "{source} canceló el ataque de {enemy}",
+  "cannotActivateAbility": "{investigator} no puede activar la habilidad de {source} ({blocker})",
+  "cannotTriggerAbility": "{investigator} no puede activar la habilidad {symbol} de {source} ({blocker})",
+  "chaosTokenCancelled": "Se canceló {token}",
+  "chaosTokenCancelledBy": "{source} canceló {token}",
+  "choosingSpawnLocation": "Eligiendo el lugar de aparición de {enemy}",
+  "concealed": {
+   "card": "una carta oculta",
+   "cityOfRemnants": "Ciudad de los Vestigios",
+   "cityOfRemnantsL": "Ciudad de los Vestigios (izquierda)",
+   "cityOfRemnantsM": "Ciudad de los Vestigios (centro)",
+   "cityOfRemnantsR": "Ciudad de los Vestigios (derecha)",
+   "decoy": "un señuelo",
+   "decoyVoidChimeraEarsplitter": "Quimera del Vacío (Desgarrador de Oídos)",
+   "decoyVoidChimeraFellbeak": "Quimera del Vacío (Pico Cruel)",
+   "decoyVoidChimeraFellhound": "Quimera del Vacío (Can Cruel)",
+   "decoyVoidChimeraGorefeaster": "Quimera del Vacío (Devorador de Carnes)",
+   "mimeticNemesis": "Némesis Mimética"
+  },
+  "damageCancelled": "Se cancelaron {count} puntos de daño a {target}",
+  "debug": {
+   "invalidRequest": "[Depuración] No se pudo ejecutar la solicitud",
+   "noTargetValue": "[Depuración] Este objetivo no tiene un valor comparable en una prueba; introduce una dificultad en su lugar",
+   "returnsChaosTokens": "[Depuración] {tokens} se devolvieron a la bolsa de caos | [Depuración] {tokens} se devolvieron a la bolsa de caos",
+   "revealDuringDraw": "[Depuración] Hay un robo en curso; no se pueden revelar fichas de la bolsa de caos",
+   "revealEmptyBag": "[Depuración] La bolsa de caos está vacía",
+   "revealsChaosTokens": "[Depuración] {investigator} reveló {tokens} (sin efecto) | [Depuración] {investigator} reveló {tokens} (sin efecto)",
+   "skillTestActive": "[Depuración] Ya hay una prueba de habilidad en curso",
+   "startsSkillTest": "[Depuración] Se inicia una prueba de habilidad para {investigator}"
+  },
+  "disengages": "{enemy} se desengancha de {investigator}",
+  "exposes": "{investigator} reveló {card}",
+  "exposesAt": "{investigator} reveló {card} en {location}",
+  "horrorCancelled": "Se cancelaron {count} puntos de horror a {target}",
+  "icon": {
+   "willpower": "Voluntad",
+   "intellect": "Intelecto",
+   "combat": "Combate",
+   "agility": "Agilidad",
+   "wild": "Comodín"
+  },
+  "mustPlaceConcealed": "{investigator} debe colocar {count} cartas ocultas | {investigator} debe colocar {count} cartas ocultas",
+  "mustPlaceMoreConcealed": "{investigator} debe colocar {count} cartas ocultas más | {investigator} debe colocar {count} cartas ocultas más",
+  "placedConcealed": "{investigator} colocó {count} cartas ocultas | {investigator} colocó {count} cartas ocultas",
+  "placesConcealed": "{investigator} colocó una carta oculta",
+  "placesConcealedAt": "{investigator} colocó una carta oculta en {location}",
+  "revelationCancelled": "Se canceló la revelación de {card}",
+  "revelationCancelledBy": "{source} canceló la revelación de {card}",
+  "uniqueCopyInPlaySetAside": "{card} es única y ya hay una en juego; se pone a un lado",
+  "rune": "[Runas de {rune}]",
+  "token": {
+   "0": "0",
+   "plus1": "+1",
+   "minus1": "-1",
+   "minus2": "-2",
+   "minus3": "-3",
+   "minus4": "-4",
+   "minus5": "-5",
+   "minus6": "-6",
+   "minus7": "-7",
+   "minus8": "-8",
+   "skull": "Calavera",
+   "cultist": "Cultista",
+   "tablet": "Tablilla",
+   "elderthing": "Anciano",
+   "autofail": "Fallo automático",
+   "eldersign": "Sello de los Ancianos",
+   "curse": "Maldición",
+   "bless": "Bendición",
+   "frost": "Escarcha",
+   "blood": "Sangre"
+  },
+  "exiled": "{card} fue exiliada",
+  "returnsCardsFromDiscardToHand": "{investigator} devolvió {cards} del descarte a su mano",
+  "shufflesCardsIntoDeck": "{investigator} barajó {cards} en su mazo"
+ },
+ "nav": {
+  "achievements": "Logros",
+  "cardBuilder": "Creador de cartas",
+  "bugs": "Lista de errores"
+ }
+}
